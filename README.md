@@ -1,5 +1,7 @@
 # GoreeCloud Notebook
 
+**Capture. Organize. Connect. Discover.**
+
 Planned open-source, local-first, self-hosted notebooks and connected knowledge for personal and family use.
 
 ## Status
